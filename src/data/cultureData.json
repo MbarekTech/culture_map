@@ -1,0 +1,383 @@
+[
+  {
+    "id": "fez-tanneries",
+    "title": "Tanneries Ancestrales",
+    "city": "Fez",
+    "coordinates": [
+      34.065,
+      -4.973
+    ],
+    "category": "Craftsmanship",
+    "description": "Les tanneries de Fez sont parmi les plus anciennes au monde, remontant au IXe siÃ¨cle. SituÃ©es au cÅ“ur de la MÃ©dina, les Tanneries Chouara constituent une mer de cuves en pierre remplies de teintures naturelles. Les travailleurs utilisent toujours des mÃ©thodes ancestrales pour transformer les peaux de vaches, de moutons et de chÃ¨vres en cuir marocain de haute qualitÃ©. Les couleurs vivesâ€”jaunes vif du safran, rouges du pavot et bleus de l'indigoâ€”crÃ©ent un spectacle visuel demeurÃ© inchangÃ© depuis plus de mille ans.",
+    "keywords": "Fez Tanneries Chouara cuir teinture",
+    "ambient_audio": "/assets/audio/fez-tanneries_ambient.mp3",
+    "slideshow": [
+      "/assets/images/fez-tanneries_0.jpg",
+      "/assets/images/fez-tanneries_1.jpg",
+      "/assets/images/fez-tanneries_2.jpg"
+    ],
+    "thumbnail": "/assets/thumbnails/Fez_Tanneries.png"
+  },
+  {
+    "id": "marrakech-storytelling",
+    "title": "L'Art du RÃ©cit",
+    "city": "Marrakech",
+    "coordinates": [
+      31.6258,
+      -7.9891
+    ],
+    "category": "Heritage",
+    "description": "La place Jemaa el-Fnaa Ã  Marrakech est le cÅ“ur vivant de la tradition orale marocaine. Chaque soir, les Â« Hlaykia Â» (maÃ®tres conteurs) rÃ©unissent des cercles d'auditeurs pour raconter des rÃ©cits Ã©piques de hÃ©ros, de djinns et de rois anciens. Cette pratique est reconnue par l'UNESCO comme Chef-d'œuvre du Patrimoine Oral et ImmatÃ©riel de l'HumanitÃ©. Aux cÃ´tÃ©s des conteurs, la place s'anime avec des musicians gnaoua, des charmeurs de serpents et l'arÃ´me de la nourriture de rue traditionnelle, prÃ©servant une atmosphÃ¨re sociale mÃ©diÃ©vale dans l'Ã¨re moderne.",
+    "keywords": "Jemaa el-Fnaa Marrakech culture nocturne",
+    "ambient_audio": "/assets/audio/marrakech-storytelling_ambient.mp3",
+    "slideshow": [
+      "/assets/images/marrakech-storytelling_0.jpg",
+      "/assets/images/marrakech-storytelling_1.jpg",
+      "/assets/images/marrakech-storytelling_2.jpg"
+    ],
+    "thumbnail": "/assets/thumbnails/Marrakech_Storytelling.png"
+  },
+  {
+    "id": "gnaoua-essaouira",
+    "title": "Musique Gnaoua",
+    "city": "Essaouira",
+    "coordinates": [
+      31.5085,
+      -9.7595
+    ],
+    "category": "Music",
+    "description": "Le gnaoua est une tradition musicale mystique qui mÃªle les rythmes africains aux chants spirituels islamiques. Originaire d'Afrique subsaharienne, ces cÃ©rÃ©monies spirituelles utilisent des rythmes hypnotiques et des danses extatiques pour invoquer la guÃ©rison et la connexion spirituelle. Le Festival Gnaoua mondial d'Essaouira attire chaque annÃ©e des artistes du monde entier, crÃ©ant une fusion inoubliable de sons traditionnels et contemporains.",
+    "keywords": "Musique gnaoua, festival Essaouira",
+    "ambient_audio": "/assets/audio/gnaoua-essaouira_ambient.mp3",
+    "slideshow": [
+      "/assets/images/gnaoua-essaouira_0.jpg",
+      "/assets/images/gnaoua-essaouira_1.jpg",
+      "/assets/images/gnaoua-essaouira_2.jpg"
+    ],
+    "thumbnail": "/assets/thumbnails/Gnaoua_Music.png",
+    "narration_fr": "/assets/desc/gnaoua.mp3"
+  },
+  {
+    "id": "blue-chefchaouen",
+    "title": "Architecture Bleue",
+    "city": "Chefchaouen",
+    "coordinates": [
+      35.1715,
+      -5.2697
+    ],
+    "category": "Architecture",
+    "description": "Chefchaouen est une ville montagneuse saisissante cÃ©lÃ¨bre pour ses bÃ¢timents lavÃ©s de bleu qui descendent en cascade le long du Rif. FondÃ©e en 1471 comme refuge pour les Juifs et les Maures fuyant la persÃ©cution chrÃ©tienne, la couleur bleue aurait Ã©tÃ© introduite par les rÃ©fugiÃ©s juifs qui utilisaient l'indigo pour symboliser le ciel et le paradis. Aujourd'hui, chaque ruelle offre des opportunitÃ©s photographiques de portes, murs et escaliers bleus crÃ©ant une atmosphÃ¨re Ã©thÃ©rique unlike anywhere else in the world.",
+    "keywords": "Chefchaouen rues bleues",
+    "ambient_audio": "/assets/audio/blue-chefchaouen_ambient.mp3",
+    "slideshow": [
+      "/assets/images/blue-chefchaouen_0.jpg",
+      "/assets/images/blue-chefchaouen_1.jpg",
+      "/assets/images/blue-chefchaouen_2.jpg"
+    ],
+    "thumbnail": "/assets/thumbnails/Chefchaouen_Architecture.png"
+  },
+  {
+    "id": "ait-ben-haddou",
+    "title": "Architecture Kasbah",
+    "city": "Ouarzazate",
+    "coordinates": [
+      31.047,
+      -7.132
+    ],
+    "category": "Architecture",
+    "description": "Ait Ben Haddou est un ksar fortifiÃ© (village) qui constitue un exemple stunning de l'architecture traditionnelle marocaine en terre. Construit au XIe siÃ¨cle le long de l'ancienne route caravaniÃ¨re entre le Sahara et Marrakech, ses tours en terre cuite et ses motifs gÃ©omÃ©triques complexes sont apparus dans des films comme Lawrence d'Arabie et Gladiator. Le ksar est un site du patrimoine mondial de l'UNESCO et demeure la maison de plusieurs familles qui maintiennent les techniques de construction ancestrales transmises de gÃ©nÃ©ration en gÃ©nÃ©ration.",
+    "keywords": "Ait Ben Haddou, Ksar Maroc",
+    "ambient_audio": "/assets/audio/ait-ben-haddou_ambient.mp3",
+    "slideshow": [
+      "/assets/images/ait-ben-haddou_0.jpg",
+      "/assets/images/ait-ben-haddou_1.jpg",
+      "/assets/images/ait-ben-haddou_2.jpg"
+    ],
+    "thumbnail": "/assets/thumbnails/Chefchaouen_Architecture.png"
+  },
+  {
+    "id": "taliouine-saffron",
+    "title": "RÃ©colte du Safran",
+    "city": "Taliouine",
+    "coordinates": [
+      30.531,
+      -7.893
+    ],
+    "category": "Gastronomy",
+    "description": "Taliouine est la capitale du safran du Maroc, nichÃ©e dans le Haut Atlas Ã  1 200 mÃ¨tres d'altitude. Les fleurs de crocus violet ne fleurissent que pendant deux semaines chaque octobre, lorsque les familles travaillent de l'aube au crÃ©puscule pour rÃ©colter les dÃ©licat stigmates Ã  la main. Il faut 150 000 fleurs pour produire seulement un kilogramme de l'Ã©pice la plus chÃ¨re au monde. Le climat et laltitude uniques de la rÃ©gion crÃ©ent un safran Ã  l'arÃ´me et Ã  la couleur exceptionnels, utilisÃ© dans des plats traditionnels comme le tagine et la pastilla.",
+    "keywords": "Fleur safran, Ã©pice Maroc",
+    "ambient_audio": "/assets/audio/taliouine-saffron_ambient.mp3",
+    "slideshow": [
+      "/assets/images/taliouine-saffron_0.jpg",
+      "/assets/images/taliouine-saffron_1.jpg",
+      "/assets/images/taliouine-saffron_2.jpg"
+    ],
+    "thumbnail": "/assets/thumbnails/Fez_Tanneries.png"
+  },
+  {
+    "id": "safi-pottery",
+    "title": "Arts CÃ©ramiques",
+    "city": "Safi",
+    "coordinates": [
+      32.2997,
+      -9.2372
+    ],
+    "category": "Craftsmanship",
+    "description": "Safi est un centre de production de cÃ©ramique depuis le XVIe siÃ¨cle lorsque les marchands portugais ont introduit de nouvelles techniques. La cÃ©ramique distinctive verte et blanche prÃ©sente des motifs gÃ©omÃ©triques complexes et des motifs floraux peints Ã  main levÃ©e par des artisans qualifiÃ©s. Utilisant l'argile rouge locale et des pigments naturels, chaque piÃ¨ce est tournÃ©e Ã  la main, peinte et cuite dans des fours traditionnels au bois. Aujourd'hui, Safi produit plus de 60% de la production cÃ©ramique du Maroc, avec des ateliers ouverts aux visiteurs qui peuvent regarder les artisans au travail.",
+    "keywords": "Poterie Safi, cÃ©ramique marocaine",
+    "ambient_audio": "/assets/audio/safi-pottery_ambient.mp3",
+    "slideshow": [
+      "/assets/images/safi-pottery_0.jpg",
+      "/assets/images/safi-pottery_1.jpg",
+      "/assets/images/safi-pottery_2.jpg"
+    ],
+    "thumbnail": "/assets/thumbnails/Fez_Tanneries.png"
+  },
+  {
+    "id": "tiznit-silver",
+    "title": "Bijoux BerbÃ¨res",
+    "city": "Tiznit",
+    "coordinates": [
+      29.6974,
+      -9.7316
+    ],
+    "category": "Craftsmanship",
+    "description": "Tiznit est rÃ©putÃ© dans tout le Maroc pour ses bijoux traditionnels en argent, en particulier les scripts Â« tifinagh Â» complexes et les symboles berbÃ¨res qui ornent les colliers, bracelets et boucles d'oreilles. Les souks de la ville contiennent des dizaines d'ateliers oÃ¹ les artisans martÃ¨lent, gravent et embossent l'argent en utilisant des techniques inchangÃ©es depuis des siÃ¨cles. Chaque piÃ¨ce porte une signification symboliqueâ€”les triangles reprÃ©sentent le principe fÃ©minin, tandis que les croisillons symbolisent la protection. Le cÃ©lÃ¨bre marchÃ© Â« Sebt Â» est le meilleur endroit pour trouver de l'argent berbÃ¨re authentique, les prix Ã©tant calculÃ©s au poids.",
+    "keywords": "Bijoux argent berbÃ¨re, Tiznit",
+    "ambient_audio": "/assets/audio/tiznit-silver_ambient.mp3",
+    "slideshow": [
+      "/assets/images/tiznit-silver_0.jpg",
+      "/assets/images/tiznit-silver_1.jpg",
+      "/assets/images/tiznit-silver_2.jpg"
+    ],
+    "thumbnail": "/assets/thumbnails/Fez_Tanneries.png"
+  },
+  {
+    "id": "merzouga-khamlia",
+    "title": "Culture Sahraouie",
+    "city": "Merzouga",
+    "coordinates": [
+      31.0802,
+      -3.9822
+    ],
+    "category": "Heritage",
+    "description": "Le village de Khamlia, prÃ¨s des dunes de sable Erg Chebbi, est le foyer du peuple Gnawaâ€”descendants des Africains subsahariens amenÃ©s au Maroc comme esclaves il y a des siÃ¨cles. Leur musique combine les rythmes ouest-africains avec le mysticisme islamique, featuring the heavy, hypnotic sound of the guembri (three-stringed bass lute). Les visiteurs peuvent vivre des cÃ©rÃ©monies et des reprÃ©sentations musicales gnawa authentiques dans le village, oÃ¹ le dÃ©sert lui-mÃªme devient un instrument avec les sables mobiles crÃ©ant une percussion naturelle sous les Ã©toiles.",
+    "keywords": "DÃ©sert Sahara, musique Khamlia",
+    "ambient_audio": "/assets/audio/merzouga-khamlia_ambient.mp3",
+    "slideshow": [
+      "/assets/images/merzouga-khamlia_0.jpg",
+      "/assets/images/merzouga-khamlia_1.jpg",
+      "/assets/images/merzouga-khamlia_2.jpg"
+    ],
+    "thumbnail": "/assets/thumbnails/Gnaoua_Music.png"
+  },
+  {
+    "id": "rabat-oudaya",
+    "title": "Jardins Andalouses",
+    "city": "Rabat",
+    "coordinates": [
+      34.0315,
+      -6.8361
+    ],
+    "category": "Architecture",
+    "description": "La Kasbah des Oudayas est une citadelle royale fortifiÃ©e surplombant l'ocÃ©an Atlantique Ã  Rabat. Ses jardins de style andalou, crÃ©Ã©s par les rÃ©fugiÃ©s andalous qui ont fui l'Espagne au XVIIe siÃ¨cle, prÃ©sentent des orangers, du jasmin et des fontaines qui Ã©voquent les jardins de Grenade. Les maisons bleues et blanches Ã  l'intÃ©rieur de la kasbah reflÃ¨tent l'influence artistique de ces exilÃ©s maures. Se promener dans ses ruelles Ã©troites donne l'impression de remonter dans l'Espagne mÃ©diÃ©vale tout en restant incontournablement marocain.",
+    "keywords": "Kasbah des Oudayas, Rabat",
+    "ambient_audio": "/assets/audio/rabat-oudaya_ambient.mp3",
+    "slideshow": [
+      "/assets/images/rabat-oudaya_0.jpg",
+      "/assets/images/rabat-oudaya_1.jpg",
+      "/assets/images/rabat-oudaya_2.jpg"
+    ],
+    "thumbnail": "/assets/thumbnails/Chefchaouen_Architecture.png"
+  },
+  {
+    "id": "imilchil-marriage",
+    "title": "Foire des FianÃ§ailles",
+    "city": "Imilchil",
+    "coordinates": [
+      32.1539,
+      -5.6133
+    ],
+    "category": "Heritage",
+    "description": "Chaque septembre, le petit village du Haut Atlas d'Imilchil accueille le Moussem d'Imilchilâ€”une foire traditionnelle de mariage oÃ¹ les couples berbÃ¨res se rencontrent et se marient depuis des siÃ¨cles. Selon la lÃ©gende, le festival est nÃ© de deux amants maudits, Ait Abdi et Ait Ighir, dont les larmes ont formÃ© les lacs Isli et Tislit Ã  proximitÃ©. Les jeunes hommes et femmes des villages environnants s'habillent en costumes traditionnels Ã©laborÃ©s, les nÃ©gociations Ã©tant menÃ©es par les aÃ®nÃ©s des familles. Le festival se poursuit depuis plus de 400 ans, prÃ©servant une forme ancienne de cour.",
+    "keywords": "Festival Imilchil, costume berbÃ¨re",
+    "ambient_audio": "/assets/audio/imilchil-marriage_ambient.mp3",
+    "slideshow": [
+      "/assets/images/imilchil-marriage_0.jpg",
+      "/assets/images/imilchil-marriage_1.jpg",
+      "/assets/images/imilchil-marriage_2.jpg"
+    ],
+    "thumbnail": "/assets/thumbnails/Marrakech_Storytelling.png"
+  },
+  {
+    "id": "khenifra-ahidous",
+    "title": "Danse Ahidous",
+    "city": "Khenifra",
+    "coordinates": [
+      32.9397,
+      -5.6667
+    ],
+    "category": "Music",
+    "description": "Khenifra est le cÅ“ur de l'Ahidous, une danse traditionnelle berbÃ¨re interprÃ©tÃ©e par des groupes d'hommes et de femmes en costumes colorÃ©s. La danse prÃ©sente une formation circulaire oÃ¹ les danseurs se tiennent par les bras et se dÃ©placent en pas synchronisÃ©s accompagnÃ©s de clappings rhythmiques et de tambours. L'Ahidous cÃ©lÃ¨bre les rÃ©coltes, les mariages et autres occasions communautaires, chaque village ayant son propre style distinctif. La danse est particuliÃ¨rement vibrante pendant le festival annuel de l'Ahidous en aoÃ»t, oÃ¹ des groupes de tout le Moyen Atlas se rÃ©unissent pour concourir et cÃ©lÃ©brer.",
+    "keywords": "Danse Ahidous, Moyen Atlas",
+    "ambient_audio": "/assets/audio/khenifra-ahidous_ambient.mp3",
+    "slideshow": [
+      "/assets/images/khenifra-ahidous_0.jpg",
+      "/assets/images/khenifra-ahidous_1.jpg",
+      "/assets/images/khenifra-ahidous_2.jpg"
+    ],
+    "thumbnail": "/assets/thumbnails/Gnaoua_Music.png"
+  },
+  {
+    "id": "dakhla-tea",
+    "title": "ThÃ© Sahraouie",
+    "city": "Dakhla",
+    "coordinates": [
+      23.6848,
+      -15.9579
+    ],
+    "category": "Gastronomy",
+    "description": "Dans les camps de rÃ©fugiÃ©s sahraouis prÃ¨s de Dakhla, la prÃ©paration du thÃ© est un rituel sacrÃ© qui incarne l'hospitalitÃ© et la tradition. Le thÃ© est versÃ© de hauteur pour crÃ©er une couche mousseuse supÃ©rieure, avec trois verres servis pour symboliser les diffÃ©rentes phases de la vieâ€”amer comme la naissance, doux comme l'amour et doux comme la mort. Les invitÃ©s doivent accepter au moins un verre, et refuser est considÃ©rÃ© comme impoli. Cette tradition, transmise de gÃ©nÃ©ration en gÃ©nÃ©ration, reprÃ©sente la rÃ©silience et la communautÃ© dans l'un des environnements les plus difficiles au monde.",
+    "keywords": "CÃ©rÃ©monie du thÃ© sahraouie, Dakhla",
+    "ambient_audio": "/assets/audio/dakhla-tea_ambient.mp3",
+    "slideshow": [
+      "/assets/images/dakhla-tea_0.jpg",
+      "/assets/images/dakhla-tea_1.jpg",
+      "/assets/images/dakhla-tea_2.jpg"
+    ],
+    "thumbnail": "/assets/thumbnails/Fez_Tanneries.png"
+  },
+  {
+    "id": "meknes-stables",
+    "title": "HÃ©ritage Royal",
+    "city": "Meknes",
+    "coordinates": [
+      33.881,
+      -5.5536
+    ],
+    "category": "Heritage",
+    "description": "Les Ã©curies Heri es-Souani Ã  Meknes ont Ã©tÃ© construites par le sultan Moulay Ismail au XVIIe siÃ¨cle pour abriter ses 12 000 chevaux de guerre lÃ©gendaires. Ces massives structures en pierre prÃ©sentent de grands arcs et des plafonds voÃ»tÃ©s conÃ§us pour garder les animaux au frais en Ã©tÃ© et au chaud en hiver. Le complexe comprend Ã©galement des greniers avec des systÃ¨mes de ventilation sophistiquÃ©s. Aujourd'hui, les visiteurs peuvent se promener parmi les ruines de ce qui fut autrefois la plus grande Ã©curie de cavalerie de l'histoire, s'Ã©merveillant de l'ingÃ©nierie de ce ruler ambitieux.",
+    "keywords": "Heri es-Souani, Ã©curies Meknes",
+    "ambient_audio": "/assets/audio/meknes-stables_ambient.mp3",
+    "slideshow": [
+      "/assets/images/meknes-stables_0.jpg",
+      "/assets/images/meknes-stables_1.jpg",
+      "/assets/images/meknes-stables_2.jpg"
+    ],
+    "thumbnail": "/assets/thumbnails/Marrakech_Storytelling.png"
+  },
+  {
+    "id": "tafraoute-almond",
+    "title": "Fleur d'Amandier",
+    "city": "Tafraoute",
+    "coordinates": [
+      29.7212,
+      -8.9734
+    ],
+    "category": "Nature",
+    "description": "Chaque fÃ©vrier, le village anti-atlas de Tafraoute se transforme en une mer de rose lorsque les amandiers fleurissent. Les orchards en terrasses de la vallÃ©e d'Ameln crÃ©ent un contraste stunning avec les montagnes de granit rouge environnantes, fameusement peintes par Henri Matisse. Le festival annuel de la Fleur d'Amandier cÃ©lÃ¨bre ce spectacle naturel avec de la musique traditionnelle, de la danse et l'opportunitÃ© de goÃ»ter les dÃ©lices locaux Ã  base d'amandes. Les villages berbÃ¨res de la rÃ©gion cultivent des amandes depuis des siÃ¨cles, utilisant les noix dans tout, des tagines aux cosmÃ©tiques.",
+    "keywords": "Roches Tafraoute, amandiers",
+    "ambient_audio": "/assets/audio/tafraoute-almond_ambient.mp3",
+    "slideshow": [
+      "/assets/images/tafraoute-almond_0.jpg",
+      "/assets/images/tafraoute-almond_1.jpg",
+      "/assets/images/tafraoute-almond_2.jpg"
+    ],
+    "thumbnail": "/assets/thumbnails/Chefchaouen_Architecture.png"
+  },
+  {
+    "id": "el-jadida-cistern",
+    "title": "Histoire ManuÃ©line",
+    "city": "El Jadida",
+    "coordinates": [
+      33.2555,
+      -8.5008
+    ],
+    "category": "Heritage",
+    "description": "La Citerne Portugaise d'El Jadida, construite au XVIe siÃ¨cle, est un exemple remarquable de l'architecture manuÃ©lineâ€”un style portugais prÃ©sentant des sculptures sur pierre ornÃ©es et des motifs gÃ©omÃ©triques. La citerne souterraine, autrefois utilisÃ©e pour approvisionner les navires, prÃ©sente un pilier central avec des sculptures complexes et la lumiÃ¨re du soleil filtrant Ã  travers des lucarnes qui crÃ©ent une atmosphÃ¨re autre. La ville portugaise environnante de Mazagan est un site du patrimoine mondial de l'UNESCO, avec ses murs fortifiÃ©s, son Ã©glise et ses synagogues tÃ©moignant de la brÃ¨ve occupation portugaise du Maroc.",
+    "keywords": "Citerne Portugaise El Jadida",
+    "ambient_audio": "/assets/audio/el-jadida-cistern_ambient.mp3",
+    "slideshow": [
+      "/assets/images/el-jadida-cistern_0.jpg",
+      "/assets/images/el-jadida-cistern_1.jpg",
+      "/assets/images/el-jadida-cistern_2.jpg"
+    ],
+    "thumbnail": "/assets/thumbnails/Chefchaouen_Architecture.png"
+  },
+  {
+    "id": "moulay-idriss",
+    "title": "Soufisme Spirituel",
+    "city": "Moulay Idriss",
+    "coordinates": [
+      34.0583,
+      -5.523
+    ],
+    "category": "Heritage",
+    "description": "Moulay Idriss Zerhoun est la ville la plus sacrÃ©e du Maroc, fondÃ©e en 788 aprÃ¨s J.-C. par Idriss Ier, fondateur de la dynastie idrisside et petit-fils du prophÃ¨te Muhammad. Les bÃ¢timents blanchis Ã  la chaux de la ville descendent en cascade sur une colline dominÃ©e par le dÃ´me dorÃ© du mausolÃ©e du saint. Chaque dimanche, le marchÃ© hebdomadaire apporte des fermiers de toute la rÃ©gion, tandis que le moussem annuel (festival) en aoÃ»t attire des milliers de pÃ¨lerins. Les non-musulmans Ã©taient interdits d'entrÃ©e jusqu'en 1912, ajoutant Ã  la rÃ©putation mystique de la ville.",
+    "keywords": "Moulay Idriss Zerhoun ville",
+    "ambient_audio": "/assets/audio/moulay-idriss_ambient.mp3",
+    "slideshow": [
+      "/assets/images/moulay-idriss_0.jpg",
+      "/assets/images/moulay-idriss_1.jpg",
+      "/assets/images/moulay-idriss_2.jpg"
+    ],
+    "thumbnail": "/assets/thumbnails/Marrakech_Storytelling.png"
+  },
+  {
+    "id": "casablanca-zellige",
+    "title": "MosquÃ©e Hassan II",
+    "city": "Casablanca",
+    "coordinates": [
+      33.6085,
+      -7.6328
+    ],
+    "category": "Architecture",
+    "description": "La mosquÃ©e Hassan II est l'une des plus grandes mosquÃ©es au monde, capable de contenir 80 000 fidÃ¨les. Son minaret s'Ã©lÃ¨ve Ã  210 mÃ¨tres, ce qui en fait la structure religieuse la plus haute d'Afrique du Nord. L'intÃ©rieur de la mosquÃ©e prÃ©sente le plus fin artisanat marocain, avec un travail de zellige complexe couvrant 10 000 mÃ¨tres carrÃ©s, des plafonds en bois de cÃ¨dre sculptÃ© Ã  la main et des sols en marbre d'Italie. La mosquÃ©e est construite sur une plateforme surplombant l'ocÃ©an Atlantique, avec les vagues de l'ocÃ©an visibles Ã  travers des panneaux de sol en verre dans la salle de priÃ¨reâ€”un exploit d'ingÃ©nierie remarquable.",
+    "keywords": "MosquÃ©e Hassan II zellige",
+    "ambient_audio": "/assets/audio/casablanca-zellige_ambient.mp3",
+    "slideshow": [
+      "/assets/images/casablanca-zellige_0.jpg",
+      "/assets/images/casablanca-zellige_1.jpg",
+      "/assets/images/casablanca-zellige_2.jpg"
+    ],
+    "thumbnail": "/assets/thumbnails/Chefchaouen_Architecture.png"
+  },
+  {
+    "id": "azrou-carpets",
+    "title": "Tissage BerbÃ¨re",
+    "city": "Azrou",
+    "coordinates": [
+      33.4417,
+      -5.2247
+    ],
+    "category": "Craftsmanship",
+    "description": "Azrou est cÃ©lÃ¨bre pour ses tapis Beni Ourainâ€”tissÃ©s Ã  la main par des femmes berbÃ¨res dans les montagnes du Moyen Atlas en utilisant des techniques transmises de gÃ©nÃ©ration en gÃ©nÃ©ration. Ces tapis distinctifs prÃ©sentent des motifs gÃ©omÃ©triques en noir et brun sur un fond crÃ¨me, chaque design racontant une histoire ou reprÃ©sentant des symboles de protection. La laine provient de moutons locaux et est filÃ©e Ã  la main et teinte naturellement en utilisant des mÃ©thodes traditionnelles. Un seul tapis peut prendre des mois Ã  complÃ©ter, et chacun est une expression unique de la crÃ©ativitÃ© et de l'hÃ©ritage tribal du tisserand.",
+    "keywords": "Tapis Beni Ourain, Azrou",
+    "ambient_audio": "/assets/audio/azrou-carpets_ambient.mp3",
+    "slideshow": [
+      "/assets/images/azrou-carpets_0.jpg",
+      "/assets/images/azrou-carpets_1.jpg",
+      "/assets/images/azrou-carpets_2.jpg"
+    ],
+    "thumbnail": "/assets/thumbnails/Fez_Tanneries.png"
+  },
+  {
+    "id": "tangier-cafe-hafa",
+    "title": "Histoire LittÃ©raire",
+    "city": "Tanger",
+    "coordinates": [
+      35.7912,
+      -5.8212
+    ],
+    "category": "Heritage",
+    "description": "Le cafÃ© Hafa est un lieu de rassemblement pour les Ã©crivains, artistes et intellectuels depuis 1921. PerchÃ© sur les falaises au-dessus du dÃ©troit de Gibraltar, ce cafÃ© lÃ©gendaire a servi de bureau pour les Ã©crivains de la Beat Generation comme William S. Burroughs et Allen Ginsberg, ainsi que Paul Bowles, Tennessee Williams et Jean-Paul Sartre. Les sept terrasses cÃ©lÃ¨bres du cafÃ© descendent vers la mer, chacune offrant des vues panoramiques. Son thÃ© traditionnel Ã  la menthe marocain et sa pipe de haschisch ont alimentÃ© d'innombrables conversations littÃ©raires qui ont faÃ§onnÃ© la littÃ©rature du XXe siÃ¨cle.",
+    "keywords": "CafÃ© Hafa Tanger, Minzah",
+    "ambient_audio": "/assets/audio/tangier-cafe-hafa_ambient.mp3",
+    "slideshow": [
+      "/assets/images/tangier-cafe-hafa_0.jpg",
+      "/assets/images/tangier-cafe-hafa_1.jpg",
+      "/assets/images/tangier-cafe-hafa_2.jpg"
+    ],
+    "thumbnail": "/assets/thumbnails/Marrakech_Storytelling.png"
+  }
+]
